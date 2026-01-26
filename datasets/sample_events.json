@@ -1,0 +1,22 @@
+[
+  {"event_id": "evt_001", "event_type": "view", "timestamp": "2025-01-24T10:00:00Z", "user_id": "user_042", "data": {"product_id": "PROD001", "duration_seconds": 45}},
+  {"event_id": "evt_002", "event_type": "click", "timestamp": "2025-01-24T10:00:15Z", "user_id": "user_042", "data": {"product_id": "PROD001", "element": "add_to_cart_button"}},
+  {"event_id": "evt_003", "event_type": "add_to_cart", "timestamp": "2025-01-24T10:00:16Z", "user_id": "user_042", "data": {"product_id": "PROD001", "quantity": 1}},
+  {"event_id": "evt_004", "event_type": "view", "timestamp": "2025-01-24T10:01:00Z", "user_id": "user_017", "data": {"product_id": "PROD003", "duration_seconds": 120}},
+  {"event_id": "evt_005", "event_type": "view", "timestamp": "2025-01-24T10:01:30Z", "user_id": "user_089", "data": {"product_id": "PROD002", "duration_seconds": 30}},
+  {"event_id": "evt_006", "event_type": "purchase", "timestamp": "2025-01-24T10:02:00Z", "user_id": "user_042", "data": {"product_id": "PROD001", "amount": 89.99, "currency": "USD"}},
+  {"event_id": "evt_007", "event_type": "click", "timestamp": "2025-01-24T10:02:30Z", "user_id": "user_017", "data": {"product_id": "PROD003", "element": "product_image"}},
+  {"event_id": "evt_008", "event_type": "view", "timestamp": "2025-01-24T10:03:00Z", "user_id": "user_055", "data": {"product_id": "PROD004", "duration_seconds": 60}},
+  {"event_id": "evt_009", "event_type": "add_to_cart", "timestamp": "2025-01-24T10:03:30Z", "user_id": "user_017", "data": {"product_id": "PROD003", "quantity": 2}},
+  {"event_id": "evt_010", "event_type": "view", "timestamp": "2025-01-24T10:04:00Z", "user_id": "user_042", "data": {"product_id": "PROD005", "duration_seconds": 90}},
+  {"event_id": "evt_011", "event_type": "click", "timestamp": "2025-01-24T10:04:30Z", "user_id": "user_089", "data": {"product_id": "PROD002", "element": "buy_now_button"}},
+  {"event_id": "evt_012", "event_type": "purchase", "timestamp": "2025-01-24T10:04:45Z", "user_id": "user_089", "data": {"product_id": "PROD002", "amount": 149.99, "currency": "USD"}},
+  {"event_id": "evt_013", "event_type": "view", "timestamp": "2025-01-24T10:05:00Z", "user_id": "user_023", "data": {"product_id": "PROD001", "duration_seconds": 15}},
+  {"event_id": "evt_014", "event_type": "purchase", "timestamp": "2025-01-24T10:05:30Z", "user_id": "user_017", "data": {"product_id": "PROD003", "amount": 259.98, "currency": "USD"}},
+  {"event_id": "evt_015", "event_type": "view", "timestamp": "2025-01-24T10:06:00Z", "user_id": "user_055", "data": {"product_id": "PROD001", "duration_seconds": 75}},
+  {"event_id": "evt_016", "event_type": "click", "timestamp": "2025-01-24T10:06:30Z", "user_id": "user_055", "data": {"product_id": "PROD001", "element": "reviews_tab"}},
+  {"event_id": "evt_017", "event_type": "add_to_cart", "timestamp": "2025-01-24T10:07:00Z", "user_id": "user_055", "data": {"product_id": "PROD001", "quantity": 1}},
+  {"event_id": "evt_018", "event_type": "view", "timestamp": "2025-01-24T10:07:30Z", "user_id": "user_071", "data": {"product_id": "PROD002", "duration_seconds": 180}},
+  {"event_id": "evt_019", "event_type": "add_to_cart", "timestamp": "2025-01-24T10:08:00Z", "user_id": "user_071", "data": {"product_id": "PROD002", "quantity": 1}},
+  {"event_id": "evt_020", "event_type": "purchase", "timestamp": "2025-01-24T10:08:30Z", "user_id": "user_055", "data": {"product_id": "PROD001", "amount": 89.99, "currency": "USD"}}
+]

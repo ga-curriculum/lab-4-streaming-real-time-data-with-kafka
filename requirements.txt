@@ -1,0 +1,11 @@
+# Requirements for Lab 04: Kafka Streaming Pipeline
+# Install with: pip install -r requirements.txt
+
+# For simulated Kafka (no external dependencies needed)
+# Standard library: json, time, random, hashlib, threading, collections, datetime
+
+# For real Kafka (optional - requires Docker)
+kafka-python>=2.0.2
+
+# Alternative: confluent-kafka (faster, requires librdkafka)
+# confluent-kafka>=2.2.0
